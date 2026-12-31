@@ -1,0 +1,10 @@
+{
+  "modele": "yolo11n.pt",
+  "taille": 960,
+  "confiance": 0.25,
+  "ligne_debut": [0.5, 0.15],
+  "ligne_fin": [0.5, 0.9],
+  "marge_px": 24,
+  "cote_entree": -1,
+  "occupation_initiale": 0
+}
