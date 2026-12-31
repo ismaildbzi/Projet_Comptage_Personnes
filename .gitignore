@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+resultats/*
+!resultats/.gitkeep
+donnees/videos/*.mp4
+!donnees/videos/.gitkeep

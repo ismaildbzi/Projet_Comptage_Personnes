@@ -1,0 +1,50 @@
+{
+  "CAVIAR_TwoEnterShop1front": {
+    "modele": "yolo11n.pt",
+    "taille": 640,
+    "confiance": 0.25,
+    "ligne_debut": [
+      0.52,
+      0.51
+    ],
+    "ligne_fin": [
+      0.89,
+      0.51
+    ],
+    "marge_px": 3,
+    "cote_entree": -1,
+    "occupation_initiale": 0
+  },
+  "CAVIAR_TwoEnterShop2front": {
+    "modele": "yolo11n.pt",
+    "taille": 640,
+    "confiance": 0.25,
+    "ligne_debut": [
+      0.52,
+      0.53
+    ],
+    "ligne_fin": [
+      0.89,
+      0.53
+    ],
+    "marge_px": 5,
+    "cote_entree": -1,
+    "occupation_initiale": 0
+  },
+  "CAVIAR_OneLeaveShopReenter1front": {
+    "modele": "yolo11n.pt",
+    "taille": 640,
+    "confiance": 0.25,
+    "ligne_debut": [
+      0.52,
+      0.53
+    ],
+    "ligne_fin": [
+      0.89,
+      0.53
+    ],
+    "marge_px": 5,
+    "cote_entree": -1,
+    "occupation_initiale": 0
+  }
+}

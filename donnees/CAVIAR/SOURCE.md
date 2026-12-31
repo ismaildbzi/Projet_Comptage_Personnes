@@ -1,0 +1,1 @@
+CAVIAR, EC Funded CAVIAR project / IST 2001 37540. Source: https://groups.inf.ed.ac.uk/vision/DATASETS/CAVIAR/CAVIARDATA1/ . Licence indiquée sur la page : CC BY-SA. Vidéos MPEG-2 et annotations XML originales. Copies MP4 converties pour le notebook.
